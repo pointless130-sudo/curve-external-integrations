@@ -551,6 +551,14 @@
   "tags": ["defi"],
   "networks":  ["ethereum", "polygon", "bsc", "arbitrum", "avalanche", "optimism", "sonic", "gnosis", "base", "fraxtal", "monad", "etherlink", "hyperliquid", "tac", "ink", "robinhood", "xdc"]
 },{
+  "name": "yRisk",
+  "description": "Independent risk services.",
+  "imageId": "yrisk.png",
+  "appUrl": "https://yrisklabs.com/",
+  "twitterUrl": "https://x.com/yRiskLabs",
+  "tags": ["learningData"],
+  "networks":  ["ethereum"]
+},{
   "name": "Fenix Yield",
   "description": "Android app for staking ETH across five protocols, including the Curve ETH/stETH pool, from an on-chain Safe vault you own.",
   "imageId": "fenix-yield.png",
