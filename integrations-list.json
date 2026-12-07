@@ -563,7 +563,7 @@
   "description": "Android app for staking ETH across five protocols, including the Curve ETH/stETH pool, from an on-chain Safe vault you own.",
   "imageId": "fenix-yield.png",
   "appUrl": "https://fenix-yield.com/staking-app.html",
-  "twitterUrl": "https://x.com/dragonfart64361",
+  "twitterUrl": "https://x.com/FenixYield",
   "tags": ["defi", "portfolio"],
   "networks": ["ethereum"]
 }]
